@@ -1,0 +1,76 @@
+{
+  "model_type": "RandomForestClassifier",
+  "xgboost_note": "Replace with XGBClassifier(n_estimators=200,max_depth=5,learning_rate=0.1,use_label_encoder=False,eval_metric=logloss) for production",
+  "feature_names": [
+    "high_bp",
+    "high_cholesterol",
+    "cholesterol_checked",
+    "bmi",
+    "smoker",
+    "stroke",
+    "heart_disease",
+    "physical_activity",
+    "eats_fruits",
+    "eats_veggies",
+    "heavy_alcohol",
+    "has_healthcare",
+    "no_doc_cost",
+    "general_health",
+    "mental_health_days",
+    "physical_health_days",
+    "difficulty_walking",
+    "sex",
+    "age_bracket",
+    "education",
+    "income"
+  ],
+  "continuous_features": [
+    "bmi",
+    "mental_health_days",
+    "physical_health_days"
+  ],
+  "target_classes": {
+    "0": "No Diabetes",
+    "1": "Pre-Diabetic",
+    "2": "Diabetic"
+  },
+  "top_10_features": {
+    "bmi": 0.15164883198793674,
+    "age_bracket": 0.1270353442343255,
+    "income": 0.08617857358699643,
+    "general_health": 0.08525384024507075,
+    "physical_health_days": 0.07982441720255165,
+    "mental_health_days": 0.07108872352244221,
+    "education": 0.062316946755080455,
+    "high_bp": 0.054104544622571867,
+    "high_cholesterol": 0.03564363910417759,
+    "smoker": 0.031046970195357897
+  },
+  "scaler_mean": {
+    "bmi": 30.007519802512007,
+    "mental_health_days": 4.143479147346475,
+    "physical_health_days": 6.118861111659202
+  },
+  "scaler_std": {
+    "bmi": 6.302771544916292,
+    "mental_health_days": 8.520085229663447,
+    "physical_health_days": 10.206738714678488
+  },
+  "test_roc_auc": 0.7334,
+  "bmi_clip_upper": 46.0,
+  "age_brackets": {
+    "1": "18-24",
+    "2": "25-29",
+    "3": "30-34",
+    "4": "35-39",
+    "5": "40-44",
+    "6": "45-49",
+    "7": "50-54",
+    "8": "55-59",
+    "9": "60-64",
+    "10": "65-69",
+    "11": "70-74",
+    "12": "75-79",
+    "13": "80+"
+  }
+}
